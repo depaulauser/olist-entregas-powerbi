@@ -35,4 +35,4 @@ Análisis de retrasos, fletes y satisfacción del cliente en pedidos del e-comme
 Dataset público "Brazilian E-Commerce Public Dataset by Olist" (Kaggle).
 
 ## Autor
-[TATIANE COUTINHO DE PAULA] · [https://www.linkedin.com/in/tatiane-de-paula-b38137458/]
+[Tatiane de Paula] · [https://www.linkedin.com/in/tatiane-de-paula-b38137458/]
