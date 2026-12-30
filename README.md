@@ -35,4 +35,4 @@ Dataset público "Brazilian E-Commerce Public Dataset by Olist" (Kaggle).
 
 
 ## Autor
-[TATIANE COUTINHO DE PAULA] · [https://www.linkedin.com/in/tatiane-de-paula-526609412]
+[TATIANE COUTINHO DE PAULA] · [https://www.linkedin.com/in/tatiane-de-paula-b38137458/]
